@@ -1,17 +1,196 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yunlo</title>
-<meta name="description" content="Yunlo: Chinese for everyday life and work, in short conversations, words in context and regular review.">
-<link rel="stylesheet" href="style.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HjT+NSS3s1Y5nsbf+hzQfRPsRk+WsfgLRBy20LUx+eE='; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yunlo: Chinese for everyday life and work</title>
+<meta name="description" content="Learn the Chinese people use every day: short conversations, words in real sentences and audio, with help in English or Russian. For iPhone.">
+<link rel="canonical" href="https://yunlo.app/">
+<meta name="apple-itunes-app" content="app-id=6827528031">
+<meta name="theme-color" content="#29265B">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yunlo.app/">
+<meta property="og:title" content="Yunlo: Chinese for everyday life and work">
+<meta property="og:description" content="In Chinese, a computer is an electric brain. Learn the Chinese people use every day, with help in English or Russian.">
+<meta property="og:image" content="https://yunlo.app/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="home.css">
+<script>
+  // Language before the first paint: a saved choice, then ?lang=, then the browser's languages.
+  (function () {
+    var lang = "en", saved = null;
+    try { saved = localStorage.getItem("yunlo-lang"); } catch (e) {}
+    if (saved === "ru" || saved === "en") lang = saved;
+    var q = /[?&]lang=(ru|en)\b/.exec(location.search);
+    if (q) lang = q[1];
+    else if (!saved) {
+      var ls = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < ls.length; i++) {
+        var c = String(ls[i]).toLowerCase().slice(0, 2);
+        if (c === "en") break;
+        if (c === "ru" || c === "kk" || c === "ky" || c === "uz" || c === "be" || c === "tg") { lang = "ru"; break; }
+      }
+    }
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.lang = lang;
+    // Scenes fade in from play.js; if it never runs, show everything.
+    document.documentElement.classList.add("js");
+    setTimeout(function () { if (!window.__yunloReady) document.documentElement.classList.remove("js"); }, 3000);
+  })();
+</script>
 </head>
 <body>
+
+<header class="top">
+  <a class="brand" href="./"><img src="img/logo-dark.webp" alt="Yunlo" width="456" height="152"></a>
+  <label class="lang">
+    <span class="sr">Language</span>
+    <select id="lang" autocomplete="off">
+      <option value="en">English</option>
+      <option value="ru">Русский</option>
+    </select>
+  </label>
+</header>
+
 <main>
-<h1>Yunlo</h1>
-<p>Chinese for everyday life and work: short conversations, words in context and regular review, with English or Russian help.</p>
-<nav><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="licenses/">Licences</a></nav>
+  <!-- 1. The game -->
+  <section class="scene" id="s1">
+    <div class="visual">
+      <div class="deck">
+        <div class="mini m1" aria-hidden="true">
+          <div class="mini-tiles"><span>电</span><i>+</i><span>脑</span></div>
+          <div class="mini-labels"><span><span class="en">⚡ electric</span><span class="ru">⚡ электрический</span></span><span><span class="en">🧠 brain</span><span class="ru">🧠 мозг</span></span></div>
+          <div class="mini-eq">= 💻 <span class="en">computer</span><span class="ru">компьютер</span></div>
+        </div>
+        <div class="mini m2" aria-hidden="true">
+          <div class="mini-tiles"><span>火</span><i>+</i><span>山</span></div>
+          <div class="mini-labels"><span><span class="en">🔥 fire</span><span class="ru">🔥 огонь</span></span><span><span class="en">⛰️ mountain</span><span class="ru">⛰️ гора</span></span></div>
+          <div class="mini-eq">= 🌋 <span class="en">volcano</span><span class="ru">вулкан</span></div>
+        </div>
+        <div class="game" id="game" aria-label="Literal words">
+          <div class="game-top">
+            <span class="game-title" data-t="title">Literal words</span>
+            <span class="run"><b id="run">0</b> <span data-t="run">in a row</span></span>
+          </div>
+          <div class="tiles" id="tiles"></div>
+          <div class="ask" id="ask" aria-live="polite"></div>
+          <div class="options" id="options"></div>
+          <p class="hint" id="hint" data-t="hint">Tap a tile to hear the word</p>
+          <button type="button" class="next" id="next" hidden><span data-t="next">Next word</span> <span aria-hidden="true">→</span></button>
+          <div class="end" id="end" aria-live="polite">
+            <img class="end-dragon" src="img/dragon-celebrate.webp" alt="" width="384" height="384">
+            <p class="end-score"></p>
+            <p class="end-more"></p>
+            <a class="badge" href="https://apps.apple.com/app/id6827528031">
+              <img class="en" src="img/badge-app-store-en.svg" alt="Download on the App Store" width="168" height="56">
+              <img class="ru" src="img/badge-app-store-ru.svg" alt="Загрузите в App Store" width="168" height="56">
+            </a>
+            <button type="button" class="again"><span>Play again</span></button>
+          </div>
+          <noscript><p class="hint">熊 bear + 猫 cat = 熊猫, panda</p></noscript>
+        </div>
+      </div>
+    </div>
+    <div class="copy">
+      <h1>
+        <span class="en">In Chinese, a computer is an <em>electric brain</em>.</span>
+        <span class="ru">По-китайски компьютер — это <em>«электрический мозг»</em>.</span>
+      </h1>
+      <p class="sub">
+        <span class="en">Learn the Chinese people use every day, with help in English or Russian.</span>
+        <span class="ru">Китайский, на котором говорят каждый день, с помощью на русском или английском.</span>
+      </p>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/id6827528031">
+          <img class="en" src="img/badge-app-store-en.svg" alt="Download on the App Store" width="168" height="56">
+          <img class="ru" src="img/badge-app-store-ru.svg" alt="Загрузите в App Store" width="168" height="56">
+        </a>
+        <div class="qr">
+          <div class="qr-code"><img src="img/qr-app-store.svg" alt="" width="112" height="112"><img class="qr-logo" src="img/dragon-64.png" alt="" width="30" height="30"></div>
+          <div>
+            <b><span class="en">Get the Yunlo app</span><span class="ru">Скачайте Yunlo</span></b>
+            <span><span class="en">Scan the QR code with your iPhone camera to download Yunlo.</span><span class="ru">Наведите камеру iPhone на QR-код, чтобы скачать Yunlo.</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="more" href="#s2"><span class="en">More</span><span class="ru">Дальше</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+  </section>
+
+  <!-- 2. Word card -->
+  <section class="scene" id="s2">
+    <div class="visual">
+      <div class="stack one">
+        <div class="phone">
+          <img class="en" src="img/en-card.webp" alt="A word card: 你好, nǐ hǎo, hello, with an example sentence" width="600" height="1304" loading="lazy">
+          <img class="ru" src="img/ru-card.webp" alt="Карточка слова: 你好, nǐ hǎo, здравствуйте, с примером" width="600" height="1304" loading="lazy">
+        </div>
+        <div class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span lang="zh-Hans">你好</span> nǐ hǎo</div>
+      </div>
+    </div>
+    <div class="copy">
+      <h2><span class="en">Every word in a sentence you would really say</span><span class="ru">Каждое слово — во фразе, которую говорят на самом деле</span></h2>
+      <p class="sub"><span class="en">With pinyin and audio, and reviews that bring each word back before you forget it.</span><span class="ru">С пиньинем и аудио, и с повторением, которое возвращает слово, пока вы его не забыли.</span></p>
+    </div>
+  </section>
+
+  <!-- 3. Conversations, in English and Russian -->
+  <section class="scene" id="s3">
+    <div class="visual">
+      <div class="stack two">
+        <div class="phone back">
+          <img class="en" src="img/ru-conversation.webp" alt="The same conversation with Russian help" width="600" height="1304" loading="lazy">
+          <img class="ru" src="img/en-conversation.webp" alt="Тот же диалог с помощью на английском" width="600" height="1304" loading="lazy">
+        </div>
+        <div class="phone front">
+          <img class="en" src="img/en-conversation.webp" alt="A short conversation: ordering a drink, with English help" width="600" height="1304" loading="lazy">
+          <img class="ru" src="img/ru-conversation.webp" alt="Короткий диалог: заказ напитка, с помощью на русском" width="600" height="1304" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="copy">
+      <h2><span class="en">Short conversations from real life</span><span class="ru">Короткие диалоги из жизни</span></h2>
+      <p class="sub"><span class="en">A taxi ride, a clothes shop, a factory visit. Hear it, read it, then answer.</span><span class="ru">Такси, магазин одежды, визит на фабрику. Послушайте, прочитайте и ответьте.</span></p>
+    </div>
+  </section>
+
+  <!-- 4. Get it -->
+  <section class="scene last" id="s4">
+    <div class="visual">
+      <img class="mascot" src="img/dragon.webp" alt="" width="768" height="768" loading="lazy">
+    </div>
+    <div class="copy">
+      <h2><span class="en">Start with one word.</span><span class="ru">Начните с одного слова.</span></h2>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/id6827528031">
+          <img class="en" src="img/badge-app-store-en.svg" alt="Download on the App Store" width="168" height="56">
+          <img class="ru" src="img/badge-app-store-ru.svg" alt="Загрузите в App Store" width="168" height="56">
+        </a>
+        <div class="qr">
+          <div class="qr-code"><img src="img/qr-app-store.svg" alt="" width="112" height="112"><img class="qr-logo" src="img/dragon-64.png" alt="" width="30" height="30"></div>
+          <div>
+            <b><span class="en">Get the Yunlo app</span><span class="ru">Скачайте Yunlo</span></b>
+            <span><span class="en">Scan the QR code with your iPhone camera to download Yunlo.</span><span class="ru">Наведите камеру iPhone на QR-код, чтобы скачать Yunlo.</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <span>© 2026 Yunlo</span>
+      <nav>
+        <a href="support/"><span class="en">Support</span><span class="ru">Поддержка</span></a>
+        <a href="privacy/"><span class="en">Privacy</span><span class="ru">Конфиденциальность</span></a>
+        <a href="terms/"><span class="en">Terms</span><span class="ru">Условия</span></a>
+        <a href="licenses/"><span class="en">Licences</span><span class="ru">Лицензии</span></a>
+        <a href="mailto:support@yunlo.app">support@yunlo.app</a>
+      </nav>
+    </footer>
+  </section>
 </main>
+
+<script src="play.js" defer></script>
 </body>
 </html>
