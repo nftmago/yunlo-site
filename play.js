@@ -163,5 +163,11 @@
   } else {
     scenes.forEach(function (s) { s.classList.add("in"); });
   }
+  // The header gets a hairline once the page has scrolled (phones show it as a solid bar).
+  var top = document.querySelector(".top");
+  if (top) {
+    var onScroll = function () { top.classList.toggle("scrolled", window.scrollY > 4); };
+    window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  }
   window.__yunloReady = true;
 })();

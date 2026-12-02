@@ -234,11 +234,14 @@ footer a:hover { color: var(--ink); }
 
 /* Tablet and phone: text first, then the visual */
 @media (max-width: 899px) {
-  .scene { grid-template-columns: 1fr; min-height: 0; padding: 116px 20px 72px; row-gap: 40px; }
+  .scene { grid-template-columns: 1fr; min-height: 0; padding: 104px 20px 72px; row-gap: 40px; }
   .scene + .scene { padding-top: 24px; }
   .copy { order: -1; }
   .brand img { height: 52px; }
-  .top { padding: 18px 20px; background: linear-gradient(var(--bg) 60%, rgba(41, 38, 91, 0)); }
+  /* A solid bar: a fade let the text scrolling past show through behind the logo (2 Dec 2026). */
+  .top { padding: 12px 20px; padding-top: max(12px, env(safe-area-inset-top)); background: rgba(41, 38, 91, .94);
+    -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border-bottom: 1px solid transparent; transition: border-color .2s; }
+  .top.scrolled { border-bottom-color: rgba(255, 255, 255, .12); }
   .lang select { height: 40px; font-size: 15px; padding: 0 38px 0 14px; }
   .lang::after { right: 15px; }
   .more, .qr, .mini { display: none; }
