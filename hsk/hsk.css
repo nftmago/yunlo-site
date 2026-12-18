@@ -1,0 +1,58 @@
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:#fff;background:#1b1840 radial-gradient(ellipse at 38% -10%,#4c439c,#241f53 60%,#171532) fixed;min-height:100vh;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#caccff}
+header,main,footer{max-width:980px;margin:auto;padding:16px 20px}
+header{display:flex;align-items:center;justify-content:space-between}
+header .lang{font-size:15px;text-decoration:none;border:1px solid #ffffff38;border-radius:14px;padding:7px 12px}
+.hero{padding:18px 0 6px}
+.eyebrow{letter-spacing:.13em;color:#ffcf6b;font-size:13px;font-weight:800;text-transform:uppercase;margin:0}
+h1{font-size:clamp(30px,5vw,50px);letter-spacing:-.03em;line-height:1.1;margin:12px 0}
+.hero p{color:#d9d7f1;max-width:62ch}
+.levels{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 4px}
+.levels a,.levels span{min-width:42px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 9px;border-radius:14px;border:1px solid #ffffff38;background:#ffffff12;font-weight:650;text-decoration:none;color:#fff}
+.levels span{background:#ffcf6b;border-color:#ffcf6b;color:#251f49}
+.cta{display:flex;gap:16px;align-items:flex-start;margin:22px 0;padding:20px;border-radius:24px;background:linear-gradient(145deg,#ffffff18,#ffffff08);border:1px solid #ffffff30}
+.cta h2{margin:0 0 6px;font-size:22px;letter-spacing:-.01em}
+.cta p{margin:0 0 14px;color:#d9d7f1;max-width:58ch}
+.cta .note{font-size:14px;color:#b9b6dc;margin:10px 0 0}
+.cta .button{display:inline-block;background:#ffcf6b;color:#251f49;font-weight:700;text-decoration:none;border-radius:17px;padding:13px 20px}
+.cta .badge img{display:block}
+.cta>img{flex:none}
+.app{margin:14px 0 0}
+.app a{color:#ffcf6b;font-weight:650;text-decoration:none}
+#filter{width:100%;min-height:48px;margin:8px 0 14px;padding:12px 16px;border-radius:17px;border:1px solid #ffffff38;background:#ffffff12;color:#fff;font:inherit}
+#filter::placeholder{color:#b9b6dc}
+#nothing{color:#d9d7f1}
+.words{list-style:none;margin:0 0 6px;padding:0}
+.words li{display:grid;grid-template-columns:3.2rem 11rem 10rem 1fr;grid-template-areas:"n hz py m" ". ex ex ex";gap:2px 14px;align-items:baseline;padding:12px 0;border-bottom:1px solid #ffffff1c;content-visibility:auto;contain-intrinsic-size:auto 84px}
+.words.plain li{contain-intrinsic-size:auto 52px}
+.n{grid-area:n;color:#9f9bcb;font-size:14px;font-variant-numeric:tabular-nums}
+.hz{grid-area:hz;display:flex;align-items:center;gap:8px}
+.z{font:500 28px/1.25 "PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+.py{grid-area:py;color:#ffcf6b;font-size:17px}
+.m{grid-area:m}
+.ex{grid-area:ex;color:#d9d7f1;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin-top:4px}
+.ez{font:19px/1.4 "PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;color:#fff}
+.ep{color:#b9b6dc}
+.et{flex-basis:100%}
+.play{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid #ffffff38;background:#ffffff12;color:#ffcf6b;font-size:13px;line-height:1;cursor:pointer;padding:0 0 0 2px}
+.play:hover,.play.on{border-color:#ffcf6b;background:#ffcf6b26}
+.hub{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.hub a{display:block;padding:18px;border-radius:20px;border:1px solid #ffffff30;background:#ffffff12;text-decoration:none;color:#fff}
+.hub a:hover{border-color:#ffcf6b}
+.hub strong{display:block;font-size:24px}
+.hub span{color:#d9d7f1;font-size:15px}
+.faq{margin-top:34px}
+.faq h2{font-size:24px}
+.faq h3{font-size:18px;margin:18px 0 4px}
+.faq p{margin:0;color:#d9d7f1;max-width:70ch}
+footer{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:#b9b6dc;font-size:15px;padding-block:28px 40px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+[hidden]{display:none!important}
+@media (max-width:720px){
+.words li{grid-template-columns:2.4rem 1fr;grid-template-areas:"n hz" ". py" ". m" ". ex";gap:1px 8px;contain-intrinsic-size:auto 150px}
+.words.plain li{contain-intrinsic-size:auto 100px}
+.cta{flex-direction:column;gap:8px}
+.cta>img{width:48px;height:48px}
+}

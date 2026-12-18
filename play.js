@@ -145,7 +145,9 @@
   var sel = $("lang");
   if (sel) {
     sel.value = lang();
+    $("puzzle").onclick = function(){ this.href="challenge/?lang="+lang(); };
     sel.addEventListener("change", function () {
+      if(sel.value==="vi"){location.href="vi/";return;}
       var l = sel.value === "ru" ? "ru" : "en";
       root.setAttribute("data-lang", l); root.lang = l;
       try { localStorage.setItem("yunlo-lang", l); } catch (e) {}

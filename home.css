@@ -293,3 +293,16 @@ footer a:hover { color: var(--ink); }
   .js .mini.m2 { transform: rotate(8deg) !important; }
   .js .stack.two .back { transform: rotate(-7deg) scale(.9) !important; }
 }
+
+#puzzle { color: #ffda8b; font-size: 15px; font-weight: 650; text-align:center; text-decoration: none; padding: 10px 6px; line-height:1.15 }
+#puzzle:focus-visible, #puzzle:hover { text-decoration:underline }
+@media (max-width: 430px) {
+  .top .brand img { width: 110px; height:auto }
+  .top .lang select { padding: 9px 28px 9px 10px; font-size: 14px }
+  .top .lang::after { right: 12px }
+  #puzzle { font-size: 14px; max-width: 85px }
+}
+@media (max-width: 360px) {
+  .top .brand img { width: 88px }
+  .top { padding-inline: 10px }
+}

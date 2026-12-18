@@ -2,17 +2,17 @@
 <html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HjT+NSS3s1Y5nsbf+hzQfRPsRk+WsfgLRBy20LUx+eE='; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-h0DwFeafxCzcIqXzzfHszryFjAzz52IP3t6MGaSr2Jo='; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yunlo: Chinese for everyday life and work</title>
-<meta name="description" content="Learn the Chinese people use every day: short conversations, words in real sentences and audio, with help in English or Russian. For iPhone.">
+<meta name="description" content="Learn the Chinese people use every day: short conversations, words in real sentences and audio, with help in English, Russian or Vietnamese. For iPhone.">
 <link rel="canonical" href="https://yunlo.app/">
 <meta name="apple-itunes-app" content="app-id=6827528031">
 <meta name="theme-color" content="#29265B">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yunlo.app/">
 <meta property="og:title" content="Yunlo: Chinese for everyday life and work">
-<meta property="og:description" content="In Chinese, a computer is an electric brain. Learn the Chinese people use every day, with help in English or Russian.">
+<meta property="og:description" content="In Chinese, a computer is an electric brain. Learn the Chinese people use every day, with help in English, Russian or Vietnamese.">
 <meta property="og:image" content="https://yunlo.app/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,6 +29,7 @@
     try { saved = localStorage.getItem("yunlo-lang"); } catch (e) {}
     if (saved === "ru" || saved === "en") lang = saved;
     var q = /[?&]lang=(ru|en)\b/.exec(location.search);
+    if (/[?&]lang=vi\b/.test(location.search) || (!q && !saved && /^vi/i.test(navigator.language))) location.replace("vi/");
     if (q) lang = q[1];
     else if (!saved) {
       var ls = navigator.languages || [navigator.language || ""];
@@ -50,11 +51,13 @@
 
 <header class="top">
   <a class="brand" href="./"><img src="img/logo-dark.webp" alt="Yunlo" width="456" height="152"></a>
+  <a id="puzzle" href="challenge/"><span class="en">Daily puzzle</span><span class="ru">Загадка дня</span></a>
   <label class="lang">
     <span class="sr">Language</span>
     <select id="lang" autocomplete="off">
       <option value="en">English</option>
       <option value="ru">Русский</option>
+      <option value="vi">Tiếng Việt</option>
     </select>
   </label>
 </header>
@@ -104,8 +107,8 @@
         <span class="ru">По-китайски компьютер — это <em>«электрический мозг»</em>.</span>
       </h1>
       <p class="sub">
-        <span class="en">Learn the Chinese people use every day, with help in English or Russian.</span>
-        <span class="ru">Китайский, на котором говорят каждый день, с помощью на русском или английском.</span>
+        <span class="en">Learn the Chinese people use every day, with help in English, Russian or Vietnamese.</span>
+        <span class="ru">Китайский, на котором говорят каждый день, с подсказками на русском, английском или вьетнамском.</span>
       </p>
       <div class="get">
         <a class="badge" href="https://apps.apple.com/app/apple-store/id6827528031?pt=128049517&amp;ct=yunlo-site&amp;mt=8">
@@ -185,6 +188,8 @@
     <footer>
       <span>© 2026 Yunlo</span>
       <nav>
+        <a href="ru/hsk/">Слова HSK</a>
+        <a href="vi/hsk/">Từ vựng HSK</a>
         <a href="support/"><span class="en">Support</span><span class="ru">Поддержка</span></a>
         <a href="privacy/"><span class="en">Privacy</span><span class="ru">Конфиденциальность</span></a>
         <a href="terms/"><span class="en">Terms</span><span class="ru">Условия</span></a>

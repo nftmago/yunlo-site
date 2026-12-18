@@ -1,0 +1,527 @@
+[
+  {
+    "h": "要",
+    "p": "yào",
+    "gloss": {
+      "en": "want; would like",
+      "ru": "хотеть; хотел(а) бы",
+      "vi": "muốn; cần"
+    },
+    "line": "我要这个。",
+    "translation": {
+      "en": "I’d like this one.",
+      "ru": "Мне вот это, пожалуйста.",
+      "vi": "Tôi lấy cái này."
+    }
+  },
+  {
+    "h": "这个",
+    "p": "zhège",
+    "gloss": {
+      "en": "this one",
+      "ru": "этот; это",
+      "vi": "cái này"
+    },
+    "line": "这个，谢谢。",
+    "translation": {
+      "en": "This one, thank you.",
+      "ru": "Вот это, спасибо.",
+      "vi": "Cái này, cảm ơn."
+    }
+  },
+  {
+    "h": "一杯",
+    "p": "yì bēi",
+    "gloss": {
+      "en": "one cup or glass",
+      "ru": "одна чашка; один стакан",
+      "vi": "một cốc"
+    },
+    "line": "我要一杯茶。",
+    "translation": {
+      "en": "I’d like a cup of tea.",
+      "ru": "Мне чашку чая, пожалуйста.",
+      "vi": "Cho tôi một cốc trà."
+    }
+  },
+  {
+    "h": "拿铁",
+    "p": "nátiě",
+    "gloss": {
+      "en": "latte",
+      "ru": "латте",
+      "vi": "latte"
+    },
+    "line": "我要一杯拿铁。",
+    "translation": {
+      "en": "I’d like a latte.",
+      "ru": "Мне латте, пожалуйста.",
+      "vi": "Cho tôi một cốc latte."
+    }
+  },
+  {
+    "h": "大杯",
+    "p": "dà bēi",
+    "gloss": {
+      "en": "large (cup)",
+      "ru": "большой (стакан)",
+      "vi": "cỡ lớn (cốc)"
+    },
+    "line": "我要大杯的。",
+    "translation": {
+      "en": "I’ll have a large.",
+      "ru": "Мне большой.",
+      "vi": "Tôi lấy cỡ lớn."
+    }
+  },
+  {
+    "h": "师傅",
+    "p": "shīfu",
+    "gloss": {
+      "en": "driver (form of address)",
+      "ru": "обращение к водителю",
+      "vi": "anh/bác tài (cách xưng hô)"
+    },
+    "line": "师傅，去机场。",
+    "translation": {
+      "en": "Driver, to the airport, please.",
+      "ru": "В аэропорт, пожалуйста.",
+      "vi": "Anh ơi, đi sân bay."
+    }
+  },
+  {
+    "h": "尾号",
+    "p": "wěihào",
+    "gloss": {
+      "en": "last digits (of a number)",
+      "ru": "последние цифры (номера)",
+      "vi": "số đuôi (của một dãy số)"
+    },
+    "line": "手机尾号多少？",
+    "translation": {
+      "en": "What are the last digits of your phone?",
+      "ru": "Какие последние цифры вашего телефона?",
+      "vi": "Số đuôi điện thoại là bao nhiêu?"
+    }
+  },
+  {
+    "h": "赶时间",
+    "p": "gǎn shíjiān",
+    "gloss": {
+      "en": "be in a hurry",
+      "ru": "торопиться",
+      "vi": "đang vội"
+    },
+    "line": "不好意思，我赶时间。",
+    "translation": {
+      "en": "Sorry, I’m in a hurry.",
+      "ru": "Извините, я тороплюсь.",
+      "vi": "Xin lỗi, tôi đang vội."
+    }
+  },
+  {
+    "h": "导航",
+    "p": "dǎoháng",
+    "gloss": {
+      "en": "sat nav; navigation",
+      "ru": "навигатор",
+      "vi": "định vị; chỉ đường"
+    },
+    "line": "按导航走就行。",
+    "translation": {
+      "en": "Just follow the sat nav.",
+      "ru": "Езжайте по навигатору.",
+      "vi": "Cứ theo định vị là được."
+    }
+  },
+  {
+    "h": "堵车",
+    "p": "dǔchē",
+    "gloss": {
+      "en": "traffic jam",
+      "ru": "пробка",
+      "vi": "tắc đường"
+    },
+    "line": "前面堵车了。",
+    "translation": {
+      "en": "There’s a jam up ahead.",
+      "ru": "Впереди пробка.",
+      "vi": "Phía trước tắc đường rồi."
+    }
+  },
+  {
+    "h": "起订量",
+    "p": "qǐdìngliàng",
+    "gloss": {
+      "en": "minimum order quantity",
+      "ru": "минимальный объём заказа",
+      "vi": "số lượng đặt hàng tối thiểu (MOQ)"
+    },
+    "line": "起订量多少？",
+    "translation": {
+      "en": "What's the minimum order?",
+      "ru": "Какой минимальный заказ?",
+      "vi": "Số lượng đặt tối thiểu là bao nhiêu?"
+    }
+  },
+  {
+    "h": "报价",
+    "p": "bàojià",
+    "gloss": {
+      "en": "price quote",
+      "ru": "ценовое предложение",
+      "vi": "báo giá"
+    },
+    "line": "报价发我一下。",
+    "translation": {
+      "en": "Please send me the quote.",
+      "ru": "Пришлите мне цену, пожалуйста.",
+      "vi": "Gửi báo giá cho tôi nhé."
+    }
+  },
+  {
+    "h": "打样",
+    "p": "dǎyàng",
+    "gloss": {
+      "en": "make a sample",
+      "ru": "изготовить образец",
+      "vi": "làm hàng mẫu"
+    },
+    "line": "能先打样吗？",
+    "translation": {
+      "en": "Can you make a sample first?",
+      "ru": "Можно сначала изготовить образец?",
+      "vi": "Làm mẫu trước được không?"
+    }
+  },
+  {
+    "h": "单价",
+    "p": "dānjià",
+    "gloss": {
+      "en": "unit price",
+      "ru": "цена за единицу",
+      "vi": "đơn giá"
+    },
+    "line": "五百件单价多少？",
+    "translation": {
+      "en": "What is the unit price for 500 units?",
+      "ru": "Какова цена за единицу при заказе 500 штук?",
+      "vi": "500 cái thì đơn giá bao nhiêu?"
+    }
+  },
+  {
+    "h": "样品",
+    "p": "yàngpǐn",
+    "gloss": {
+      "en": "sample",
+      "ru": "образец",
+      "vi": "hàng mẫu"
+    },
+    "line": "先看一下样品。",
+    "translation": {
+      "en": "Let me see the sample first.",
+      "ru": "Давайте сначала посмотрим образец.",
+      "vi": "Cho tôi xem hàng mẫu trước."
+    }
+  },
+  {
+    "h": "多少钱",
+    "p": "duōshao qián",
+    "gloss": {
+      "en": "how much does it cost?",
+      "ru": "сколько стоит?",
+      "vi": "bao nhiêu tiền?"
+    },
+    "line": "这个多少钱？",
+    "translation": {
+      "en": "How much is this?",
+      "ru": "Сколько это стоит?",
+      "vi": "Cái này bao nhiêu tiền?"
+    }
+  },
+  {
+    "h": "太贵了",
+    "p": "tài guì le",
+    "gloss": {
+      "en": "too expensive",
+      "ru": "слишком дорого",
+      "vi": "đắt quá"
+    },
+    "line": "太贵了吧？",
+    "translation": {
+      "en": "Isn't that a bit expensive?",
+      "ru": "Не дороговато ли?",
+      "vi": "Thế thì đắt quá nhỉ?"
+    }
+  },
+  {
+    "h": "便宜点",
+    "p": "piányi diǎn",
+    "gloss": {
+      "en": "a little cheaper",
+      "ru": "чуть дешевле",
+      "vi": "rẻ hơn một chút"
+    },
+    "line": "便宜点，可以吗？",
+    "translation": {
+      "en": "Could you make it a bit cheaper?",
+      "ru": "Можно немного дешевле?",
+      "vi": "Bớt một chút được không?"
+    }
+  },
+  {
+    "h": "块",
+    "p": "kuài",
+    "gloss": {
+      "en": "yuan (spoken)",
+      "ru": "юань в разговорной речи",
+      "vi": "tệ (khẩu ngữ)"
+    },
+    "line": "七十块，可以吗？",
+    "translation": {
+      "en": "Would seventy yuan work?",
+      "ru": "Семьдесят юаней устроит?",
+      "vi": "Bảy mươi tệ được không?"
+    }
+  },
+  {
+    "h": "一共",
+    "p": "yígòng",
+    "gloss": {
+      "en": "altogether",
+      "ru": "всего",
+      "vi": "tổng cộng"
+    },
+    "line": "一共七十块。",
+    "translation": {
+      "en": "Seventy yuan altogether.",
+      "ru": "Всего семьдесят юаней.",
+      "vi": "Tổng cộng bảy mươi tệ."
+    }
+  },
+  {
+    "h": "在",
+    "p": "zài",
+    "gloss": {
+      "en": "at; in",
+      "ru": "находиться в; находиться на",
+      "vi": "ở; tại"
+    },
+    "line": "我在学校。",
+    "translation": {
+      "en": "I’m at school.",
+      "ru": "Я в школе.",
+      "vi": "Tôi đang ở trường."
+    }
+  },
+  {
+    "h": "哪里",
+    "p": "nǎlǐ",
+    "gloss": {
+      "en": "where",
+      "ru": "где",
+      "vi": "ở đâu"
+    },
+    "line": "你在哪里？",
+    "translation": {
+      "en": "Where are you?",
+      "ru": "Где ты?",
+      "vi": "Bạn đang ở đâu?"
+    }
+  },
+  {
+    "h": "学校",
+    "p": "xuéxiào",
+    "gloss": {
+      "en": "school",
+      "ru": "школа",
+      "vi": "trường học"
+    },
+    "line": "学校在哪里？",
+    "translation": {
+      "en": "Where is the school?",
+      "ru": "Где школа?",
+      "vi": "Trường học ở đâu?"
+    }
+  },
+  {
+    "h": "地铁站",
+    "p": "dìtiězhàn",
+    "gloss": {
+      "en": "metro station",
+      "ru": "станция метро",
+      "vi": "ga tàu điện ngầm"
+    },
+    "line": "地铁站不远。",
+    "translation": {
+      "en": "The metro station isn’t far.",
+      "ru": "Станция метро недалеко.",
+      "vi": "Ga tàu điện ngầm không xa."
+    }
+  },
+  {
+    "h": "远",
+    "p": "yuǎn",
+    "gloss": {
+      "en": "far",
+      "ru": "далеко",
+      "vi": "xa"
+    },
+    "line": "学校远吗？",
+    "translation": {
+      "en": "Is the school far?",
+      "ru": "Школа далеко?",
+      "vi": "Trường có xa không?"
+    }
+  },
+  {
+    "h": "点菜",
+    "p": "diǎn cài",
+    "gloss": {
+      "en": "order food",
+      "ru": "заказывать еду",
+      "vi": "gọi món"
+    },
+    "line": "我们点菜吧。",
+    "translation": {
+      "en": "Let's order.",
+      "ru": "Давай закажем еду.",
+      "vi": "Mình gọi món đi."
+    }
+  },
+  {
+    "h": "不要辣",
+    "p": "bú yào là",
+    "gloss": {
+      "en": "not spicy, please",
+      "ru": "без острого",
+      "vi": "đừng cho cay"
+    },
+    "line": "不要辣，谢谢。",
+    "translation": {
+      "en": "Not spicy, please.",
+      "ru": "Не острое, пожалуйста.",
+      "vi": "Đừng cho cay, cảm ơn."
+    }
+  },
+  {
+    "h": "打包",
+    "p": "dǎbāo",
+    "gloss": {
+      "en": "pack to take away",
+      "ru": "упаковать с собой",
+      "vi": "gói mang về"
+    },
+    "line": "吃不完，打包吧。",
+    "translation": {
+      "en": "Can't finish it. Let's pack it up.",
+      "ru": "Не осилим. Давай возьмём с собой.",
+      "vi": "Ăn không hết, gói lại đi."
+    }
+  },
+  {
+    "h": "菜单",
+    "p": "càidān",
+    "gloss": {
+      "en": "menu",
+      "ru": "меню",
+      "vi": "thực đơn"
+    },
+    "line": "能看一下菜单吗？",
+    "translation": {
+      "en": "Could I see the menu?",
+      "ru": "Можно посмотреть меню?",
+      "vi": "Cho tôi xem thực đơn được không?"
+    }
+  },
+  {
+    "h": "推荐",
+    "p": "tuījiàn",
+    "gloss": {
+      "en": "recommend",
+      "ru": "рекомендовать",
+      "vi": "gợi ý; giới thiệu"
+    },
+    "line": "有什么推荐的吗？",
+    "translation": {
+      "en": "What would you recommend?",
+      "ru": "Что посоветуете?",
+      "vi": "Có món gì gợi ý không?"
+    }
+  },
+  {
+    "h": "在吗",
+    "p": "zài ma",
+    "gloss": {
+      "en": "there? (chat opener)",
+      "ru": "ты тут? (в переписке)",
+      "vi": "có đó không? (mở đầu tin nhắn)"
+    },
+    "line": "在吗？",
+    "translation": {
+      "en": "You there?",
+      "ru": "Ты тут?",
+      "vi": "Có đó không?"
+    }
+  },
+  {
+    "h": "哈哈哈",
+    "p": "hāhāhā",
+    "gloss": {
+      "en": "hahaha",
+      "ru": "ха-ха-ха",
+      "vi": "hahaha"
+    },
+    "line": "哈哈哈，太像了。",
+    "translation": {
+      "en": "Haha, such a resemblance.",
+      "ru": "Ха-ха-ха, точно похож.",
+      "vi": "Hahaha, giống thật."
+    }
+  },
+  {
+    "h": "晚安",
+    "p": "wǎn'ān",
+    "gloss": {
+      "en": "good night",
+      "ru": "спокойной ночи",
+      "vi": "chúc ngủ ngon"
+    },
+    "line": "晚安，明天聊。",
+    "translation": {
+      "en": "Good night, talk tomorrow.",
+      "ru": "Спокойной ночи, завтра поболтаем.",
+      "vi": "Chúc ngủ ngon, mai nói chuyện tiếp."
+    }
+  },
+  {
+    "h": "发消息",
+    "p": "fā xiāoxi",
+    "gloss": {
+      "en": "send a message",
+      "ru": "написать сообщение",
+      "vi": "nhắn tin"
+    },
+    "line": "到了给我发消息。",
+    "translation": {
+      "en": "Message me when you get there.",
+      "ru": "Напиши, когда доберёшься.",
+      "vi": "Đến nơi thì nhắn cho tôi."
+    }
+  },
+  {
+    "h": "语音",
+    "p": "yǔyīn",
+    "gloss": {
+      "en": "voice message",
+      "ru": "голосовое сообщение",
+      "vi": "tin nhắn thoại"
+    },
+    "line": "语音听不了。",
+    "translation": {
+      "en": "I can’t play the voice message.",
+      "ru": "Голосовое не воспроизводится.",
+      "vi": "Không nghe được tin nhắn thoại."
+    }
+  }
+]
